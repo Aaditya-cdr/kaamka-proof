@@ -1,0 +1,9 @@
+services:
+  kaamka-proof:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kaamka-proof-app
+    ports:
+      - "3000:80"
+    restart: unless-stopped
